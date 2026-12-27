@@ -1,0 +1,80 @@
+{
+  "name": "mania-graphics",
+  "productName": "Manía Graphics",
+  "version": "1.0.0",
+  "description": "Sistema de gestión y catálogo 3D para Manía Graphics",
+  "main": "electron/main.cjs",
+  "author": "Manía Graphics",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/scripts/seed.js --force",
+    "test": "node --test tests/unit tests/api",
+    "test:e2e": "node tests/e2e/e2e.js",
+    "test:all": "npm test && npm run test:e2e",
+    "docs": "node docs/generate-docs.js",
+    "dist": "electron-builder --win portable",
+    "electron": "electron ."
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible": "^6.0.0",
+    "@fontsource/outfit": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "docx": "^9.21.0",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "sweetalert2": "^11.26.35",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "electron": "45.2.3",
+    "electron-builder": "^26.18.0",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6"
+  },
+  "build": {
+    "appId": "com.maniagraphics.app",
+    "productName": "Manía Graphics",
+    "copyright": "Copyright © 2026 Manía Graphics",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "electron/**/*",
+      "server/**/*",
+      "public/**/*",
+      "package.json",
+      "!server/scripts/**",
+      "!data/**",
+      "!tests/**",
+      "!docs/**"
+    ],
+    "extraResources": [
+      {
+        "from": "public/assets",
+        "to": "public/assets"
+      }
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "portable mania.${ext}"
+    },
+    "portable": {
+      "artifactName": "portable mania.${ext}",
+      "requestExecutionLevel": "user"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset="0.55" stop-color="#ff8a5b"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="4" fill="#14102a" opacity="0.85"/></pattern>
+  <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b1a5e"/><stop offset="1" stop-color="#0d0820"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd9bd"/><stop offset="1" stop-color="#f39b7c"/></linearGradient>
+</defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect x="0" y="0" width="300" height="260" fill="url(#dots)"/>
+  <rect x="560" y="560" width="240" height="240" fill="url(#dots)"/>
+  <circle cx="640" cy="190" r="110" fill="#14b8a6"/>
+  <circle cx="120" cy="640" r="120" fill="#7c3aed"/>
+  <rect x="90" y="80" width="220" height="58" rx="8" fill="#14102a" transform="rotate(-8 200 109)"/>
+  <text x="200" y="122" text-anchor="middle" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="36" fill="#ffd23f" transform="rotate(-8 200 109)">POP ART</text>
+  <g transform="translate(400 420)">
+    <path d="M-150 -40 C-190 -260 -70 -320 20 -316 C150 -318 228 -220 196 -30 C250 20 240 140 200 250 C140 330 -140 330 -206 240 C-238 130 -210 30 -150 -40 Z" fill="url(#hair)"/>
+    <path d="M-110 250 C-150 340 150 340 110 250 Z" fill="#ff4f8b"/>
+    <path d="M-112 -150 C-100 -230 100 -230 112 -150 L128 30 C120 150 70 218 0 232 C-70 218 -120 150 -128 30 Z" fill="url(#skin)"/>
+    <path d="M-128 -120 C-110 -220 -40 -252 0 -240 C60 -252 112 -218 128 -120 C70 -160 -70 -160 -128 -120 Z" fill="url(#hair)"/>
+    <circle cx="-100" cy="70" r="26" fill="#f59e0b"/>
+    <circle cx="100" cy="70" r="26" fill="#f59e0b"/>
+    <g>
+      <rect x="-108" y="-42" width="96" height="62" rx="16" fill="#14102a" transform="rotate(-6 -60 -11)"/>
+      <rect x="12" y="-42" width="96" height="62" rx="16" fill="#14102a" transform="rotate(6 60 -11)"/>
+      <rect x="-16" y="-22" width="32" height="10" rx="5" fill="#14102a"/>
+      <path d="M-92 -14 L-54 -26 M54 -26 L92 -14" stroke="#ffffff" stroke-width="5" opacity="0.45" stroke-linecap="round"/>
+    </g>
+    <path d="M-4 58 C-12 98 -18 112 4 116 C14 118 22 114 26 108" fill="none" stroke="#c2705b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-40 162 C-16 150 16 150 40 162 C28 190 -28 190 -40 162 Z" fill="#e11d48"/>
+    <path d="M-26 184 C-10 196 10 196 26 184 C16 204 -16 204 -26 184 Z" fill="#9f1239"/>
+    <circle cx="-128" cy="132" r="12" fill="#fde68a"/>
+    <circle cx="128" cy="132" r="12" fill="#fde68a"/>
+    <path d="M-140 300 L-90 360 L-130 360 M140 300 L90 360 L130 360" fill="none" stroke="#ffd23f" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="748" text-anchor="middle" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="42" letter-spacing="10" fill="#14102a">RETRATO ILUSTRADO</text>
+</svg>

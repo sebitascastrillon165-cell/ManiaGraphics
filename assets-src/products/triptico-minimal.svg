@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6efe3"/><stop offset="1" stop-color="#eadbc7"/></linearGradient>
+  <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6b26b"/><stop offset="1" stop-color="#e07a5f"/></linearGradient>
+  <pattern id="grain" width="60" height="60" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.6" fill="#b08968" opacity="0.3"/><circle cx="42" cy="38" r="1.2" fill="#b08968" opacity="0.25"/></pattern>
+</defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#grain)"/>
+  <g>
+    <rect x="56" y="70" width="212" height="660" rx="6" fill="#fbf6ee" stroke="#d9c7b0" stroke-width="3"/>
+    <rect x="294" y="70" width="212" height="660" rx="6" fill="#fbf6ee" stroke="#d9c7b0" stroke-width="3"/>
+    <rect x="532" y="70" width="212" height="660" rx="6" fill="#fbf6ee" stroke="#d9c7b0" stroke-width="3"/>
+  </g>
+  <g>
+    <path d="M92 480 L92 300 C92 228 232 228 232 300 L232 480 Z" fill="#d98c6a"/>
+    <circle cx="162" cy="244" r="60" fill="url(#sun)"/>
+    <path d="M80 560 C120 520 200 520 240 560 C200 592 120 592 80 560 Z" fill="#a3b18a"/>
+    <path d="M80 610 C140 590 180 600 240 610 M80 646 C140 626 180 636 240 646" fill="none" stroke="#b08968" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M330 540 L330 360 C330 250 470 250 470 360 L470 540 Z" fill="#e9c46a"/>
+    <path d="M352 540 L352 380 C352 306 448 306 448 380 L448 540 Z" fill="#3f6b5c"/>
+    <circle cx="400" cy="436" r="26" fill="#f6efe3"/>
+    <path d="M310 602 L490 602 M330 632 L470 632" stroke="#b08968" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M568 540 L568 320 C568 200 708 200 708 320 L708 540 Z" fill="#a8b5a0"/>
+    <path d="M590 540 L590 336 C590 238 686 238 686 336 L686 540 Z" fill="#fbf6ee"/>
+    <circle cx="638" cy="386" r="56" fill="#e07a5f"/>
+    <path d="M590 470 C620 450 656 450 686 470 C660 500 616 500 590 470 Z" fill="#3d405b"/>
+    <path d="M580 600 C622 576 660 580 700 600 M590 640 C626 622 656 626 690 640" fill="none" stroke="#b08968" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="780" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="20" letter-spacing="12" fill="#8a6b52">TRÍPTICO MINIMAL · COLECCIÓN HOGAR</text>
+</svg>

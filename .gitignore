@@ -1,0 +1,34 @@
+# Dependencias y artefactos de compilación
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Datos locales, base de datos SQLite y archivos subidos
+data/
+*.db
+*.db-wal
+*.db-shm
+uploads/
+.jwt-secret
+
+# Configuración y registros
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+logs/
+
+# Pruebas y QA
+test-results/
+playwright-report/
+.mania-qa/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp

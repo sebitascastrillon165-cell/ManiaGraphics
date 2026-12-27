@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e11d2e"/><stop offset="0.55" stop-color="#a80f1f"/><stop offset="1" stop-color="#160a0d"/></linearGradient>
+  <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e1"/><stop offset="1" stop-color="#64748b"/></linearGradient>
+</defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <g opacity="0.16" fill="#ffffff">
+    <rect x="-100" y="0" width="50" height="50"/><rect x="-155" y="50" width="50" height="50"/><rect x="0" y="0" width="50" height="50"/><rect x="-55" y="50" width="50" height="50"/><rect x="100" y="0" width="50" height="50"/><rect x="45" y="50" width="50" height="50"/><rect x="200" y="0" width="50" height="50"/><rect x="145" y="50" width="50" height="50"/><rect x="300" y="0" width="50" height="50"/><rect x="245" y="50" width="50" height="50"/><rect x="400" y="0" width="50" height="50"/><rect x="345" y="50" width="50" height="50"/><rect x="500" y="0" width="50" height="50"/><rect x="445" y="50" width="50" height="50"/><rect x="600" y="0" width="50" height="50"/><rect x="545" y="50" width="50" height="50"/><rect x="700" y="0" width="50" height="50"/><rect x="645" y="50" width="50" height="50"/><rect x="800" y="0" width="50" height="50"/><rect x="745" y="50" width="50" height="50"/><rect x="900" y="0" width="50" height="50"/><rect x="845" y="50" width="50" height="50"/><rect x="1000" y="0" width="50" height="50"/><rect x="945" y="50" width="50" height="50"/><rect x="1100" y="0" width="50" height="50"/><rect x="1045" y="50" width="50" height="50"/><rect x="1200" y="0" width="50" height="50"/><rect x="1145" y="50" width="50" height="50"/><rect x="1300" y="0" width="50" height="50"/><rect x="1245" y="50" width="50" height="50"/><rect x="1400" y="0" width="50" height="50"/><rect x="1345" y="50" width="50" height="50"/>
+  </g>
+  <path d="M0 620 L800 300 L800 800 L0 800 Z" fill="#0f0a0d" opacity="0.92"/>
+  <g stroke="#ffffff" stroke-opacity="0.22" stroke-width="8" stroke-linecap="round">
+    <line x1="40" y1="150" x2="330" y2="78"/><line x1="20" y1="200" x2="250" y2="144"/><line x1="40" y1="250" x2="180" y2="216"/>
+  </g>
+  <g transform="translate(470 340) rotate(-8)">
+    <text x="14" y="16" text-anchor="middle" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="420" font-weight="900" fill="#000000" opacity="0.5">R</text>
+    <text x="0" y="0" text-anchor="middle" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="420" font-weight="900" fill="#ffffff">R</text>
+    <path d="M-160 -50 L-260 -120 M-150 30 L-250 10 M-150 110 L-240 150" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity="0.9"/>
+  </g>
+  <g transform="translate(0 0)">
+    <path d="M76 598 L330 598 L300 650 L46 650 Z" fill="#facc15"/>
+    <text x="188" y="634" text-anchor="middle" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="32" letter-spacing="5" fill="#14102a">RACING KIT</text>
+  </g>
+  <text x="76" y="726" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="76" font-weight="900" letter-spacing="4" fill="#ffffff">VELOCIDAD</text>
+  <text x="76" y="766" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="24" letter-spacing="8" fill="#fca5a5">TANQUE · CARENADO · COLÍN · MG</text>
+  <g transform="translate(700 110)">
+    <circle r="58" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.8"/>
+    <text y="14" text-anchor="middle" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="44" fill="#ffffff">27</text>
+  </g>
+</svg>

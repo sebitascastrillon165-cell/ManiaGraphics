@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d28d9"/><stop offset="0.55" stop-color="#c026d3"/><stop offset="1" stop-color="#f43f5e"/></linearGradient>
+  <linearGradient id="holo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.35" stop-color="#f0abfc"/><stop offset="0.65" stop-color="#fde68a"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#1e0a45" flood-opacity="0.45"/></filter>
+  <pattern id="pdot" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="3" fill="#ffffff" opacity="0.14"/></pattern>
+</defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#pdot)"/>
+  <text x="400" y="86" text-anchor="middle" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="42" letter-spacing="16" fill="#ffffff">STICKER PACK</text>
+  <g filter="url(#sh)">
+    <g transform="translate(212 236) rotate(-8)">
+      <circle r="118" fill="#ffffff"/>
+      <circle r="94" fill="#ffd23f"/>
+      <circle cx="-34" cy="-22" r="14" fill="#14102a"/><circle cx="34" cy="-22" r="14" fill="#14102a"/>
+      <path d="M-46 24 C-20 62 20 62 46 24" fill="none" stroke="#14102a" stroke-width="13" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(590 228) rotate(9)">
+      <path d="M20 -130 L-70 -8 L-8 -8 L-34 122 L74 -24 L10 -24 Z" fill="#ffffff" stroke="#ffffff" stroke-width="26" stroke-linejoin="round"/>
+      <path d="M20 -130 L-70 -8 L-8 -8 L-34 122 L74 -24 L10 -24 Z" fill="#22d3ee"/>
+    </g>
+    <g transform="translate(406 430) rotate(4)">
+      <path d="M0 96 C-130 10 -112 -92 -44 -92 C-18 -92 0 -72 0 -52 C0 -72 18 -92 44 -92 C112 -92 130 10 0 96 Z" fill="#ffffff"/>
+      <path d="M0 76 C-108 4 -94 -72 -40 -72 C-16 -72 0 -56 0 -38 C0 -56 16 -72 40 -72 C94 -72 108 4 0 76 Z" fill="#ec4899"/>
+      <path d="M-46 -34 C-34 -50 -18 -50 -8 -34" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(180 580) rotate(-12)">
+      <rect x="-148" y="-62" width="296" height="124" rx="54" fill="#ffffff"/>
+      <rect x="-132" y="-46" width="264" height="92" rx="42" fill="#14102a"/>
+      <text x="0" y="16" text-anchor="middle" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="48" fill="#d9f99d">MANÍA</text>
+      <path d="M-96 62 L-122 96 L-58 62 Z" fill="#ffffff"/>
+    </g>
+    <g transform="translate(612 594) rotate(10)">
+      <path d="M0 -108 L26 -34 L104 -34 L42 12 L66 88 L0 44 L-66 88 L-42 12 L-104 -34 L-26 -34 Z" fill="#ffffff" stroke="#ffffff" stroke-width="24" stroke-linejoin="round"/>
+      <path d="M0 -108 L26 -34 L104 -34 L42 12 L66 88 L0 44 L-66 88 L-42 12 L-104 -34 L-26 -34 Z" fill="url(#holo)"/>
+    </g>
+    <g transform="translate(398 674) rotate(-3)">
+      <ellipse rx="128" ry="56" fill="#ffffff"/>
+      <ellipse rx="112" ry="42" fill="#14b8a6"/>
+      <text x="0" y="12" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="4" fill="#ffffff">6 DISEÑOS</text>
+    </g>
+  </g>
+  <text x="400" y="772" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="22" letter-spacing="8" fill="#fdf4ff">VINILO LAMINADO · RESISTENTE AL AGUA</text>
+</svg>
